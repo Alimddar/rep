@@ -1,0 +1,60 @@
+{
+  "lacin": {
+    "favorites": [
+      2
+    ],
+    "history": [
+      {
+        "songId": 2,
+        "playedAt": 1779222768062
+      },
+      {
+        "songId": 6,
+        "playedAt": 1779222763353
+      },
+      {
+        "songId": 3,
+        "playedAt": 1779222760961
+      },
+      {
+        "songId": 7,
+        "playedAt": 1779222757259
+      },
+      {
+        "songId": 5,
+        "playedAt": 1779222679761
+      },
+      {
+        "songId": 4,
+        "playedAt": 1779222671843
+      },
+      {
+        "songId": 1,
+        "playedAt": 1779222579448
+      }
+    ],
+    "playlists": [
+      {
+        "id": "mpd3b3eo-sx5fl5",
+        "name": "salam",
+        "songIds": [],
+        "createdAt": 1779222785281
+      },
+      {
+        "id": "starter-mix",
+        "name": "Starter Mix",
+        "songIds": [
+          1,
+          2,
+          4
+        ],
+        "createdAt": 1767225600000
+      }
+    ]
+  },
+  "demo": {
+    "favorites": [],
+    "history": [],
+    "playlists": []
+  }
+}
